@@ -165,3 +165,5 @@ img{max-width:100%;display:block}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
 
 .footer .tiny a{color:inherit;text-decoration:underline}
+
+.nowrap{white-space:nowrap}
